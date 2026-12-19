@@ -1,6 +1,3 @@
-# Descripcion
-Este proyecto esta creado para solucionar un puzle burr mediante el uso de la IA. Ademas de aprender a sistematizar la resolucion de un problema de forma logica y estructurada. 
-
 # Estudio de un puzle burr de seis piezas
 
 Estudio de cómo se reconstruyó y resolvió por ordenador un puzle de madera a partir de fotografías. Incluye la explicación, los programas originales, una versión reproducible, pruebas, ilustraciones y las guías de montaje en color y en blanco y negro.
@@ -78,3 +75,6 @@ Cada pieza se codificó en seis secciones de 2 × 2 cubos. Un algoritmo de búsq
 El primer modelo se había reconstruido invertido como en un espejo. Tras detectar el problema en la pieza B, se reflejó el montaje completo y se comprobó de nuevo el recorrido. Los dibujos de este proyecto corresponden a esa versión corregida.
 
 El modelo interpreta medidas y cortes a partir de imágenes: no simula tolerancias, redondeos, fricción, deformaciones, agarre ni movimientos simultáneos de varias piezas. Las 12 disposiciones y su equivalencia se refieren exclusivamente a la plantilla y las reglas descritas en el estudio; no prueban una unicidad universal del puzle físico.
+
+# Herramienta de trabajo
+Este proyecto se ha realizado en chatgpt (no codex) con el modelo terra-6.1 desde un dispositivo movil.
