@@ -1,3 +1,6 @@
+# Descripcion
+Este proyecto esta creado para solucionar un puzle burr mediante el uso de la IA. Ademas de aprender a sistematizar la resolucion de un problema de forma logica y estructurada. 
+
 # Estudio de un puzle burr de seis piezas
 
 Estudio de cómo se reconstruyó y resolvió por ordenador un puzle de madera a partir de fotografías. Incluye la explicación, los programas originales, una versión reproducible, pruebas, ilustraciones y las guías de montaje en color y en blanco y negro.
