@@ -76,5 +76,6 @@ El primer modelo se había reconstruido invertido como en un espejo. Tras detect
 
 El modelo interpreta medidas y cortes a partir de imágenes: no simula tolerancias, redondeos, fricción, deformaciones, agarre ni movimientos simultáneos de varias piezas. Las 12 disposiciones y su equivalencia se refieren exclusivamente a la plantilla y las reglas descritas en el estudio; no prueban una unicidad universal del puzle físico.
 
-# Herramienta de trabajo
-Este proyecto se ha realizado en chatgpt (no codex) con el modelo terra-6.1 desde un dispositivo movil.
+---
+
+*Este proyecto se ha realizado en chatgpt (no codex) con el modelo terra-6.1 desde un dispositivo movil.*
